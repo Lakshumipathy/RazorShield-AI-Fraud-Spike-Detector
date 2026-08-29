@@ -1,0 +1,15 @@
+# RazorShield AI — ML pipeline dependencies
+# Install with: pip install -r ml/requirements.txt
+#
+# NOTE: No exact version pins to avoid source-build failures on Windows.
+# These constraints select stable pre-built wheels (>=py3.9, Win/Linux/Mac).
+
+# Core data handling
+pandas>=2.0.0
+numpy>=1.24.0
+
+# ML (used starting Phase 1 — training)
+scikit-learn>=1.3.0
+
+# Utilities
+tqdm>=4.65.0

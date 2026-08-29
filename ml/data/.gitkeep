@@ -1,0 +1,5 @@
+# ML data directory
+
+- `raw/`       — Source data files. NEVER commit real transaction data here (gitignored).
+- `processed/` — Feature-engineered datasets output by the pipeline (gitignored).
+- `samples/`   — Tiny synthetic datasets safe to commit for CI and demos.

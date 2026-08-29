@@ -1,0 +1,6 @@
+# samples/
+
+Small synthetic datasets that are safe to commit.
+Used for unit testing and CI pipelines.
+
+Real transaction data must NEVER be committed to source control.

@@ -1,0 +1,23 @@
+# ML — .gitignore
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Data (never commit raw PII data)
+data/raw/
+data/processed/
+
+# Model artifacts (large binary files)
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.bin
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Generated figures
+reports/figures/
